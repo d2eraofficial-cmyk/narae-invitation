@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>나래인형마을 연말파티 초대장</title>
+  <meta name="description" content="카드를 탭하면 열리는 웹 초대장" />
+  <meta property="og:title" content="나래인형마을 End of Year Party 2025" />
+  <meta property="og:description" content="카드를 탭하면 열리는 초대장을 확인하세요" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#faf9f6" />
+  <link rel="preload" href="styles.css" as="style">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <h1 class="sr-only">나래인형마을 연말파티 초대장</h1>
+    <div class="scene" aria-live="polite">
+      <div class="book" id="book" role="button" aria-pressed="false" aria-label="초대장 열기/닫기">
+        <figure class="cover">
+          <img src="assets/cover.jpg" alt="연말파티 초대장 표지" />
+          <figcaption class="tap-hint">탭해서 열기</figcaption>
+        </figure>
+        <section class="inner" aria-describedby="inside-title">
+          <div class="paper">
+            <h2 id="inside-title">End of Year Party 2025</h2>
+            <p class="brand">나래인형마을 연말파티</p>
+            <p class="msg">한 해 동안 수고하셨습니다. 함께 따뜻한 시간을 보내요.</p>
+            <dl class="details">
+              <div><dt>Date</dt><dd>2025년 12월 13일 (토)</dd></div>
+              <div><dt>Time</dt><dd>18:00 ~</dd></div>
+              <div><dt>Venue</dt><dd>가든플라자</dd></div>
+              <div><dt>주소</dt><dd>충북 청주시 상당구 월평로 258, 5층</dd></div>
+            </dl>
+            <p class="cta">
+              <a target="_blank" href="https://maps.google.com/?q=%EC%B6%A9%EB%B6%81%20%EC%B2%AD%EC%A3%BC%EC%8B%9C%20%EC%83%81%EB%8B%B9%EA%B5%AC%20%EC%9B%94%ED%8F%89%EB%A1%9C%20258">
+                지도 열기
+              </a>
+            </p>
+            <p class="foot">카드를 다시 탭하면 닫혀요.</p>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <script src="script.js" defer></script>
+</body>
+</html>
